@@ -15,6 +15,7 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    environment: release
     name: Publish and Release
     steps:
       - name: Checkout code

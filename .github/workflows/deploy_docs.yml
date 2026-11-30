@@ -83,6 +83,7 @@ jobs:
           path: ${{ env.PUBLIC_DIR }}
 
   deploy:
+    environment: release
     needs: build
     permissions:
       pages: write
